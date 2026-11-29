@@ -1,11 +1,16 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "youtube": {
     "channelId": "UCwZp3l_DFMtGEqqYOY9Odxw",
     "handle": "@Ummahti",
-    "videos": 135,
+    "videos": 136,
     "subscribers": 15300,
     "latest": [
+      {
+        "id": "LyxQ8Lp02Xo",
+        "title": "Young Qari Recites Surah An-Nisa | Quran Recitation 4:108",
+        "published": "2026-11-29"
+      },
       {
         "id": "01MRmQnN-1M",
         "title": "Ash Shams Beautifully recited",
@@ -60,11 +65,6 @@
         "id": "_i3C9Ir3yi4",
         "title": "Death, When the veil is finally removed from your eyes 🎧 #fyp #islamicreminder #surah #quran #recite",
         "published": "2026-10-22"
-      },
-      {
-        "id": "yvdfefQ-MaA",
-        "title": "Yajuj and Majuj (Gog and Magog) | Hidden linguistic miracle in Surah Al-Kahf?  #quran #kahf #surah",
-        "published": "2026-10-21"
       }
     ],
     "source": "youtube-feed"
